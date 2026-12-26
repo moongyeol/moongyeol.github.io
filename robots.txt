@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://moongyeol.com/sitemap.xml
+
+#DaumWebMasterTool:f84b206180da8a340f74b9a01731e10a502bef03750bc9ec432f47ae28bbe9f9:dh67FadfobRs5bb1vxGG+A==
