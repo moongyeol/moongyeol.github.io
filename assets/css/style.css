@@ -1060,6 +1060,13 @@ body.no-scroll { overflow: hidden; }
 .tdetail-qa p:first-child { font-weight: 600; color: var(--ink); margin-bottom: 8px; }
 .tdetail-qa p:last-child { margin: 0; }
 
+.tdetail-qa p + .dot-list { margin-bottom: 1em; }
+
+/* Condition (진료과목) detail pages */
+.cond-icon { width: 120px; height: 120px; object-fit: contain; margin: 0 auto 18px; }
+.treat-back:has(+ .cond-icon) { display: block; }
+.tdetail-close.cond-close { background: var(--bg); }
+
 .tdetail-simple { display: flex; flex-direction: column; gap: 18px; }
 .tdetail-simple p { margin: 0; }
 

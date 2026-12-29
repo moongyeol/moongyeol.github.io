@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://moongyeol.com/</loc></url>
+  <url><loc>https://moongyeol.com/conditions/depression.html</loc></url>
+  <url><loc>https://moongyeol.com/conditions/anxiety.html</loc></url>
+  <url><loc>https://moongyeol.com/conditions/insomnia.html</loc></url>
+  <url><loc>https://moongyeol.com/conditions/burnout.html</loc></url>
+  <url><loc>https://moongyeol.com/conditions/adhd.html</loc></url>
+  <url><loc>https://moongyeol.com/conditions/dementia.html</loc></url>
+  <url><loc>https://moongyeol.com/conditions/treatment-resistant-depression.html</loc></url>
   <url><loc>https://moongyeol.com/assessments/apnotrack.html</loc></url>
   <url><loc>https://moongyeol.com/assessments/cat.html</loc></url>
   <url><loc>https://moongyeol.com/assessments/chronotrack.html</loc></url>
